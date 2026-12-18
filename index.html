@@ -1,11 +1,5 @@
 <!doctype html>
-<!--
-  Free website template by 8B: https://8b.com/templates/squarefoot/
-  Source: https://github.com/8bsite/home-renovation-website-template
-  MIT License (code) https://8b.com/ · Photos: Unsplash License, see CREDITS.md · Fonts: Google Fonts (OFL)
-  One HTML file, no build step. Notes for people and AI agents: README.md and AGENTS.md.
-  Scroll motion: CSS scroll-driven animations and an inline script, no libraries. A GSAP build of this page: index.gsap.html.
--->
+
 <html lang="en">
 <head>
     <!-- Digital Motion demonstration website -->
@@ -19,11 +13,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Squarefoot · Renovations and extensions drawn on graph paper, Manchester · Demo by Digital Motion</title>
 <meta name="description" content="Squarefoot designs and builds kitchens, rear extensions, loft conversions and bathrooms for terraced and semi-detached houses in south Manchester. One sheet of graph paper, one crew.">
-<meta name="generator" content="8B Templates">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Squarefoot · Renovations and extensions drawn on graph paper, Manchester">
 <meta property="og:description" content="Squarefoot designs and builds kitchens, rear extensions, loft conversions and bathrooms for terraced and semi-detached houses in south Manchester. One sheet of graph paper, one crew.">
-<meta property="og:image" content="https://your-domain.example/preview.png" data-8b-placeholder="og-image">
+<meta property="og:image" content="https://your-domain.example/preview.png" data-site-placeholder="og-image">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preload" href="https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9Gayo.woff2" as="font" type="font/woff2" crossorigin>
@@ -182,10 +175,10 @@
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
 }
 </style>
-<style data-8b-part="layers">
+<style data-site-part="layers">
 @layer tokens, base, atoms, layout, sections, scenes;
 </style>
-<style data-8b-part="tokens">
+<style data-site-part="tokens">
 @layer tokens {
 :root {
   --color-1: #e9dfcb;
@@ -205,7 +198,7 @@
 }
 }
 </style>
-<style data-8b-part="base">
+<style data-site-part="base">
 @layer base {
 @font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial Bold"), local("Arial-BoldMT"), local("Helvetica Bold"); font-weight: 550 799; size-adjust: 99.8%; ascent-override: 98.2%; descent-override: 26.1%; line-gap-override: 0%; }
 @font-face { font-family: "Schibsted Grotesk Fallback"; src: local("Arial"), local("ArialMT"), local("Helvetica"); font-weight: 100 549; size-adjust: 106.1%; ascent-override: 92.4%; descent-override: 24.5%; line-gap-override: 0%; }
@@ -237,12 +230,12 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .sr-only { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 }
 </style>
-<style data-8b-part="8b-style">
+<style data-site-part="8b-style">
 @property --i { syntax: '<number>'; inherits: true; initial-value: 0; }
 @property --n { syntax: '<number>'; inherits: true; initial-value: 0; }
-@layer base { [data-8b-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
+@layer base { [data-site-items] > * { --i: calc(sibling-index() - 1); --n: sibling-count(); } }
 </style>
-<style data-8b-part="system">
+<style data-site-part="system">
 @layer atoms {
 .m-text { font-family: var(--font-1); font-size: 17px; font-weight: 400; line-height: 1.55; letter-spacing: 0; text-transform: none; font-style: normal; }
 .m-text-2 { font-family: var(--font-1); font-size: clamp(44px, 7.6vw, 112px); font-weight: 500; line-height: 0.94; letter-spacing: -0.045em; text-transform: none; font-style: normal; }
@@ -285,10 +278,10 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .m-tile svg { width: 100%; height: 100%; fill: var(--color-7); }
 }
 </style>
-<style data-8b-part="section:nav">
+<style data-site-part="section:nav">
 @layer sections {
 #nav { position: fixed; inset: 0 0 auto; z-index: 50; pointer-events: none; transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1); }
-:root #nav:where(#nav[data-8b-hidden]) { transform: translateY(calc(-100% - 20px)); }
+:root #nav:where(#nav[data-site-hidden]) { transform: translateY(calc(-100% - 20px)); }
 #nav .nv-bar { pointer-events: auto; position: relative; z-index: 1; display: flex; align-items: center; gap: 22px; width: min(820px, calc(100% - 32px)); margin: 14px auto 0; padding: 7px 7px 7px 14px; }
 #nav .nv-logo { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 #nav .nv-mark { display: grid; grid-template-columns: repeat(2, 14px); gap: 2px; }
@@ -316,7 +309,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 @layer base { #nav :where(#nv-overlay[popover]) { position: static; inset: auto; margin: 0; border: 0; padding: 0; width: auto; height: auto; max-width: none; max-height: none; overflow: visible; color: inherit; background-color: transparent; } }
 </style>
-<style data-8b-part="section:opening">
+<style data-site-part="section:opening">
 @layer sections {
 #opening { position: relative; --op-top: max(52svh, 430px); --op-side: var(--space-1); }
 #opening .op-stage { position: sticky; top: 0; height: 100svh; overflow: hidden; background-color: var(--color-1); }
@@ -376,7 +369,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:method">
+<style data-site-part="section:method">
 @layer sections {
 #method { padding: clamp(96px, 14svh, 150px) 0 clamp(64px, 10svh, 110px); }
 #method .mt-head, #method .mt-body { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -407,7 +400,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:rooms">
+<style data-site-part="section:rooms">
 @layer sections {
 #rooms { padding: clamp(80px, 12svh, 130px) 0; }
 #rooms .rm-head, #rooms .rm-plan, #rooms .rm-legend { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -441,7 +434,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:pricing">
+<style data-site-part="section:pricing">
 @layer sections {
 #pricing { padding: clamp(80px, 12svh, 130px) 0; }
 #pricing .pr-head, #pricing .pr-sheets, #pricing .pr-foot { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -466,7 +459,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:projects">
+<style data-site-part="section:projects">
 @layer sections {
 #projects { position: relative; padding: clamp(80px, 12svh, 130px) 0; }
 #projects .pj-pin { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 2fr); gap: 40px 48px; align-items: start; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -485,7 +478,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:diary">
+<style data-site-part="section:diary">
 @layer sections {
 #diary { padding: clamp(80px, 12svh, 130px) 0; }
 #diary .dy-head, #diary .dy-book { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -513,7 +506,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:letter">
+<style data-site-part="section:letter">
 @layer sections {
 #letter { position: relative; overflow: clip; padding: clamp(90px, 13svh, 140px) 0 clamp(80px, 12svh, 120px); background: var(--color-4); color: var(--color-7); }
 #letter .lt-head { width: min(920px, calc(100% - 48px)); margin: 0 auto 56px; text-align: center; }
@@ -547,7 +540,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:snags">
+<style data-site-part="section:snags">
 @layer sections {
 #snags { padding: clamp(90px, 13svh, 140px) 0; }
 #snags .sn-wrap { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 56px 80px; align-items: center; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -571,7 +564,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:reviews">
+<style data-site-part="section:reviews">
 @layer sections {
 #reviews { padding: clamp(80px, 12svh, 120px) 0; }
 #reviews .rv-head, #reviews .rv-slips { width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -593,7 +586,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:faq">
+<style data-site-part="section:faq">
 @layer sections {
 #faq { padding: clamp(110px, 16svh, 170px) 0 clamp(80px, 12svh, 120px); overflow-x: clip; }
 #faq .fq-folder { position: relative; width: min(1220px, calc(100% - 32px)); margin: 0 auto; padding: 56px 48px 56px; background: var(--color-6); color: var(--color-2); border-radius: 0 var(--radius-1) var(--radius-1) var(--radius-1); box-shadow: var(--shadow-2); transform-origin: 50% 0; }
@@ -615,7 +608,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:contact">
+<style data-site-part="section:contact">
 @layer sections {
 #contact { padding: clamp(80px, 12svh, 130px) 0 clamp(90px, 13svh, 140px); }
 #contact .ct-wrap { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr); gap: 56px 72px; width: min(1180px, calc(100% - 48px)); margin: 0 auto; }
@@ -643,7 +636,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="section:footer">
+<style data-site-part="section:footer">
 @layer sections {
 #footer { position: relative; overflow: clip; padding: 80px 0 24px; background: var(--color-3); color: var(--color-7); }
 #footer .ft-mark { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; width: min(360px, 62vw); margin: 0 auto 64px; }
@@ -665,24 +658,24 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 }
 </style>
-<style data-8b-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="motion" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power2-inout: linear(0 0%, 0 2%, 0.0003 4%, 0.0009 6%, 0.002 8%, 0.004 10%, 0.0069 12%, 0.011 14%, 0.0164 16%, 0.0233 18%, 0.032 20%, 0.0426 22%, 0.0553 24%, 0.0703 26%, 0.0878 28%, 0.108 30%, 0.1311 32%, 0.1572 34%, 0.1866 36%, 0.2195 38%, 0.256 40%, 0.2964 42%, 0.3407 44%, 0.3893 46%, 0.4424 48%, 0.5 50%, 0.5576 52%, 0.6107 54%, 0.6593 56%, 0.7036 58%, 0.744 60%, 0.7805 62%, 0.8134 64%, 0.8428 66%, 0.8689 68%, 0.892 70%, 0.9122 72%, 0.9297 74%, 0.9447 76%, 0.9574 78%, 0.968 80%, 0.9767 82%, 0.9836 84%, 0.989 86%, 0.9931 88%, 0.996 90%, 0.998 92%, 0.9991 94%, 0.9997 96%, 1 98%, 1 100%); }
-[data-8b-motion~="pencil"] { animation-name: motion-pencil-clippath; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="pencil"].is-in { animation-play-state: running; }
-[data-8b-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
-[data-8b-motion~="rule"].is-in { animation-play-state: running; }
+[data-site-motion~="pencil"] { animation-name: motion-pencil-clippath; animation-duration: 0.9s; animation-delay: 0s; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="pencil"].is-in { animation-play-state: running; }
+[data-site-motion~="rule"] { animation-name: motion-rule-scale; animation-duration: 0.8s; animation-delay: 0s; animation-timing-function: var(--ease-power2-inout); animation-fill-mode: both; animation-play-state: paused; transform: none; }
+[data-site-motion~="rule"].is-in { animation-play-state: running; }
 @keyframes motion-pencil-clippath { 0% { clip-path: inset(0% 100% 0% 0%); } 99.998% { clip-path: inset(0%); } 100% { clip-path: none; } }
 @keyframes motion-rule-scale { 0% { scale: 0 1; } 100% { scale: 1; } }
-[data-8b-motion~="snap"] { animation-name: motion-snap; animation-duration: 0.75s; animation-delay: calc(mod(var(--snap-n, var(--i)), 3) * 0.08s); animation-timing-function: linear(0 0%, 0.0782 1.67%, 0.1528 3.33%, 0.2239 5%, 0.2915 6.67%, 0.3558 8.33%, 0.4168 10%, 0.4746 11.67%, 0.5293 13.33%, 0.581 15%, 0.6296 16.67%, 0.6754 18.33%, 0.7184 20%, 0.7586 21.67%, 0.7962 23.33%, 0.8313 25%, 0.8638 26.67%, 0.8939 28.33%, 0.9216 30%, 0.9471 31.67%, 0.9704 33.33%, 0.9916 35%, 1.0107 36.67%, 1.0279 38.33%, 1.0432 40%, 1.0567 41.67%, 1.0685 43.33%, 1.0787 45%, 1.0872 46.67%, 1.0943 48.33%, 1.1 50%, 1.1043 51.67%, 1.1074 53.33%, 1.1094 55%, 1.1102 56.67%, 1.11 58.33%, 1.1088 60%, 1.1068 61.67%, 1.104 63.33%, 1.1004 65%, 1.0963 66.67%, 1.0916 68.33%, 1.0864 70%, 1.0808 71.67%, 1.0749 73.33%, 1.0688 75%, 1.0624 76.67%, 1.056 78.33%, 1.0496 80%, 1.0432 81.67%, 1.037 83.33%, 1.0311 85%, 1.0254 86.67%, 1.0201 88.33%, 1.0152 90%, 1.0109 91.67%, 1.0072 93.33%, 1.0042 95%, 1.0019 96.67%, 1.0005 98.33%, 1 100%); animation-fill-mode: both; animation-play-state: paused; }
-[data-8b-motion~="snap"].is-in { animation-play-state: running; }
+[data-site-motion~="snap"] { animation-name: motion-snap; animation-duration: 0.75s; animation-delay: calc(mod(var(--snap-n, var(--i)), 3) * 0.08s); animation-timing-function: linear(0 0%, 0.0782 1.67%, 0.1528 3.33%, 0.2239 5%, 0.2915 6.67%, 0.3558 8.33%, 0.4168 10%, 0.4746 11.67%, 0.5293 13.33%, 0.581 15%, 0.6296 16.67%, 0.6754 18.33%, 0.7184 20%, 0.7586 21.67%, 0.7962 23.33%, 0.8313 25%, 0.8638 26.67%, 0.8939 28.33%, 0.9216 30%, 0.9471 31.67%, 0.9704 33.33%, 0.9916 35%, 1.0107 36.67%, 1.0279 38.33%, 1.0432 40%, 1.0567 41.67%, 1.0685 43.33%, 1.0787 45%, 1.0872 46.67%, 1.0943 48.33%, 1.1 50%, 1.1043 51.67%, 1.1074 53.33%, 1.1094 55%, 1.1102 56.67%, 1.11 58.33%, 1.1088 60%, 1.1068 61.67%, 1.104 63.33%, 1.1004 65%, 1.0963 66.67%, 1.0916 68.33%, 1.0864 70%, 1.0808 71.67%, 1.0749 73.33%, 1.0688 75%, 1.0624 76.67%, 1.056 78.33%, 1.0496 80%, 1.0432 81.67%, 1.037 83.33%, 1.0311 85%, 1.0254 86.67%, 1.0201 88.33%, 1.0152 90%, 1.0109 91.67%, 1.0072 93.33%, 1.0042 95%, 1.0019 96.67%, 1.0005 98.33%, 1 100%); animation-fill-mode: both; animation-play-state: paused; }
+[data-site-motion~="snap"].is-in { animation-play-state: running; }
 @keyframes motion-snap { 0% { translate: 0 calc(-24px - var(--snap-y, 0px)); rotate: 4deg; opacity: 0; visibility: hidden; } 100% { translate: 0 0; rotate: 0deg; opacity: 1; visibility: visible; } }
-[data-8b-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
+[data-site-motion~="mark"] { display: block; position: absolute; inset-inline-start: 0; width: 0; height: 0; pointer-events: none; }
 }
 }
 </style>
-<style data-8b-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:method" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #method :has(> .method-mark-1) { position: relative; }
@@ -698,7 +691,7 @@ html { --ease-power2-inout: linear(0 0%, 0 2%, 0.0003 4%, 0.0009 6%, 0.002 8%, 0
 }
 }
 </style>
-<style data-8b-part="scene:rooms" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:rooms" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @property --rooms-p { syntax: '<number>'; inherits: false; initial-value: 0; }
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
@@ -711,7 +704,7 @@ html { --ease-power2-inout: linear(0 0%, 0 2%, 0.0003 4%, 0.0009 6%, 0.002 8%, 0
 }
 }
 </style>
-<style data-8b-part="scene:projects" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:projects" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 @keyframes projects-travel { from { translate: 0 0; } to { translate: calc(100vw - 100%) 0; } }
@@ -747,7 +740,7 @@ html { --ease-power2-inout: linear(0 0%, 0 2%, 0.0003 4%, 0.0009 6%, 0.002 8%, 0
 }
 }
 </style>
-<style data-8b-part="scene:letter" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:letter" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #letter .lt-tile--2, #letter .lt-tile--1, #letter .lt-tile--4, #letter .lt-tile--3 { animation-range: cover 0% cover calc(50% - 12vh); animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); }
@@ -789,7 +782,7 @@ html { --ease-power2-inout: linear(0 0%, 0 2%, 0.0003 4%, 0.0009 6%, 0.002 8%, 0
 }
 }
 </style>
-<style data-8b-part="scene:snags" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:snags" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0313 12.5%, 0.0487 15.6%, 0.0699 18.7%, 0.095 21.8%, 0.125 25%, 0.1602 28.3%, 0.201 31.7%, 0.2464 35.1%, 0.2964 38.5%, 0.3478 41.7%, 0.4032 44.9%, 0.4551 47.7%, 0.5713 53.7%, 0.6163 56.2%, 0.6589 58.7%, 0.7066 61.7%, 0.7508 64.7%, 0.7913 67.7%, 0.8295 70.8%, 0.8689 74.4%, 0.9041 78.1%, 0.933 81.7%, 0.9574 85.4%, 0.9758 89%, 0.9893 92.7%, 0.9973 96.3%, 1); --ease-616f6c: linear(0, 0.1066 2.2%, 0.2067 4.4%, 0.3004 6.6%, 0.3878 8.8%, 0.4693 11%, 0.5482 13.3%, 0.621 15.6%, 0.6879 17.9%, 0.7491 20.2%, 0.8071 22.6%, 0.8594 25%, 0.908 27.5%, 0.951 30%, 0.9886 32.5%, 1.0223 35.1%, 1.0508 37.7%, 1.072 40%, 1.0896 42.3%, 1.1043 44.7%, 1.116 47.2%, 1.1242 49.7%, 1.1295 52.3%, 1.1316 54.9%, 1.1308 57.7%, 1.1233 62.4%, 1.1076 67.7%, 1.088 72.7%, 1.0377 84.3%, 1.017 90%, 1.0043 95.2%, 1.0011 97.6%, 1); }
@@ -806,7 +799,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:faq" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #faq .fq-folder { view-timeline: --faq-t1 block; view-timeline-inset: 0; animation-name: faq-div-fq-folder-translate, faq-div-fq-folder-rotate; animation-timeline: --faq-t1; animation-range: cover 0% cover 68vh; animation-timing-function: cubic-bezier(0.3333, 1, 0.6667, 1); animation-fill-mode: both; transform: none; }
@@ -815,7 +808,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:footer" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer scenes {
 #footer { view-timeline: --footer-t1 block; view-timeline-inset: 0; }
@@ -827,7 +820,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 }
 }
 </style>
-<style data-8b-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
+<style data-site-part="scene:opening" media="(prefers-reduced-motion: no-preference) and (scripting: enabled)">
 @supports (animation-timeline: view()) and (order: sibling-index()) {
 @layer sections {
   #opening .op-line { animation: op-rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) backwards; }
@@ -849,7 +842,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </head>
 <body>
 <!-- navigation: fixed paper strip: four-tile logo, wordmark, five links, Book a site visit button; two pencil notes in the corners; phone menu overlay -->
-<header id="nav" data-8b-section="navigation" data-8b-bar="hide" data-8b-bar-after="160px">
+<header id="nav" data-site-section="navigation" data-site-bar="hide" data-site-bar-after="160px">
   <div class="nv-bar m-surface">
     <a class="nv-logo" href="#opening" aria-label="Squarefoot, back to the top">
       <span class="nv-mark" aria-hidden="true">
@@ -860,7 +853,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       </span>
       <span class="nv-word">squarefoot</span>
     </a>
-    <ul class="nv-links" data-8b-items>
+    <ul class="nv-links" data-site-items>
       <li><a class="m-link" href="#method">Method</a></li>
       <li><a class="m-link" href="#rooms">Rooms</a></li>
       <li><a class="m-link" href="#pricing">Pricing</a></li>
@@ -871,10 +864,10 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     <button class="m-icon nv-menu" type="button" aria-label="Open menu" popovertarget="nv-overlay"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 6h14M3 10h14M3 14h14"/></svg></button>
   </div>
   <p class="m-note nv-corner nv-corner--left">since 2011</p>
-  <a data-8b-placeholder="phone" class="m-note m-link nv-corner nv-corner--right" href="tel:+441610000000">0161 000 0000</a>
+  <a data-site-placeholder="phone" class="m-note m-link nv-corner nv-corner--right" href="tel:+441610000000">0161 000 0000</a>
   <div class="nv-overlay" id="nv-overlay" popover>
     <button class="m-icon nv-close" type="button" aria-label="Close menu" popovertarget="nv-overlay" popovertargetaction="hide" autofocus><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5 5 15"/></svg></button>
-    <ul data-8b-items>
+    <ul data-site-items>
       <li><a class="m-link" href="#method">Method</a></li>
       <li><a class="m-link" href="#rooms">Rooms</a></li>
       <li><a class="m-link" href="#pricing">Pricing</a></li>
@@ -883,13 +876,13 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <li><a class="m-link" href="#contact">Contact</a></li>
     </ul>
     <a class="m-btn" href="#contact"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Book a site visit</span></a>
-    <a data-8b-placeholder="phone" class="m-note" href="tel:+441610000000">0161 000 0000</a>
+    <a data-site-placeholder="phone" class="m-note" href="tel:+441610000000">0161 000 0000</a>
   </div>
 </header>
 
 <main>
 <!-- opening: a full-screen sunlit-room photo in blue duotone with a paper sheet laid over it: heading, intro, pencil note, two actions and a small drawn plan (animation: scene:opening) -->
-<section id="opening" data-8b-section="opening" aria-labelledby="opening-title">
+<section id="opening" data-site-section="opening" aria-labelledby="opening-title">
   <div class="op-stage">
     <div class="op-grid" aria-hidden="true"></div>
     <div class="op-print">
@@ -929,18 +922,18 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- method: four stages (measure, draw, build, hand over) as a 2×2 contact sheet of photos that the camera zooms across, beside the four step texts (animation: scene:method) -->
-<section id="method" data-8b-section="method" aria-labelledby="method-title">
+<section id="method" data-site-section="method" aria-labelledby="method-title">
   <div class="mt-head">
     <div>
       <h2 id="method-title" class="m-text-3">From pencil to keys, with the same four people</h2>
-      <p class="m-note" data-8b-motion="pencil"><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg> no hand-offs, no strangers on site</p>
+      <p class="m-note" data-site-motion="pencil"><svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg> no hand-offs, no strangers on site</p>
     </div>
     <p class="m-text">A renovation goes wrong in the gaps between a designer, a builder and the trades. We closed the gaps: one small team measures, draws, gets the permissions and builds, and you have one phone number for all of it.</p>
   </div>
   <div class="mt-body">
     <div class="mt-stick">
       <div class="mt-frame m-surface">
-        <div class="mt-sheet" data-8b-items data-8b-fixed="4">
+        <div class="mt-sheet" data-site-items data-site-fixed="4">
           <figure class="mt-shot"><div class="m-duo"><img src="https://images.unsplash.com/photo-1709719263448-b93060a4a702?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Nnx8YnVpbGRlciUyMG1lYXN1cmluZyUyMHdhbGwlMjB0YXBlfGVufDF8MHx8fDE3OTEzNjgwNzV8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=310&q=60" alt="A builder in paint-spattered overalls holding a hard hat and a measuring tape" width="1600" height="1131" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">1 · measure</figcaption></figure>
           <figure class="mt-shot"><div class="m-duo"><img src="https://images.unsplash.com/photo-1721244654210-a505a99661e9?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8Mnx8aGFuZCUyMGRyYXdpbmclMjBmbG9vciUyMHBsYW4lMjBwZW5jaWx8ZW58MXwwfHx8MTc5MTM2ODA3NHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=320&q=60" alt="A hand-drawn floor plan of a house with walls, stairs and doorways" width="1600" height="1089" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">2 · draw</figcaption></figure>
           <figure class="mt-shot"><div class="m-duo"><img src="https://images.unsplash.com/photo-1736182615481-3795ea557614?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTl8fGtpdGNoZW4lMjByZW5vdmF0aW9uJTIwY29uc3RydWN0aW9ufGVufDF8MHx8fDE3OTEzNjgwNjd8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=290&q=60" alt="A ground floor mid-renovation with plasterboard, a mitre saw and tools across the floor" width="1600" height="1200" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">3 · build</figcaption></figure>
@@ -948,42 +941,42 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
         </div>
       </div>
     </div>
-    <ol class="mt-steps" data-8b-items data-8b-fixed="4">
+    <ol class="mt-steps" data-site-items data-site-fixed="4">
       <li class="mt-step">
         <span class="mt-num" aria-hidden="true">1</span>
         <h3 class="m-text-4">Rooms, measured</h3>
         <p class="m-text">A free site visit. We measure every room, photograph every wall and ask how you actually live in the house: who cooks, where the coats end up, which door always sticks.</p>
         <p class="m-note">about 90 minutes, tea welcome</p>
-      <span class="mark method-mark-1" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-2" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+      <span class="mark method-mark-1" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-2" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
       <li class="mt-step">
         <span class="mt-num" aria-hidden="true">2</span>
         <h3 class="m-text-4">Plans, drawn</h3>
         <p class="m-text">Within two weeks you get scaled drawings on graph paper, three layouts to choose from and an itemised price. Planning, party-wall notices and building control are ours to handle.</p>
         <p class="m-note">changes on paper cost nothing</p>
-      <span class="mark method-mark-3" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-4" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+      <span class="mark method-mark-3" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-4" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
       <li class="mt-step">
         <span class="mt-num" aria-hidden="true">3</span>
         <h3 class="m-text-4">Walls, raised</h3>
         <p class="m-text">One site lead, one crew and a weekly diary with photos. The joiner who fits your kitchen is the one who drew its cabinets, so nothing is lost between the plan and the room.</p>
         <p class="m-note">site swept every evening</p>
-      <span class="mark method-mark-5" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-6" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+      <span class="mark method-mark-5" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-6" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
       <li class="mt-step">
         <span class="mt-num" aria-hidden="true">4</span>
         <h3 class="m-text-4">Keys, handed over</h3>
         <p class="m-text">We walk the finished rooms with you, clear every item on the snag list and leave the house cleaner than we found it, with the drawings, certificates and guarantees in one folder.</p>
         <p class="m-note">ten-year workmanship guarantee</p>
-      <span class="mark method-mark-7" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-8" data-8b-motion="mark" data-8b-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
+      <span class="mark method-mark-7" data-site-motion="mark" data-site-enter="62% toggle" style="top: 0%" aria-hidden="true" hidden></span><span class="mark method-mark-8" data-site-motion="mark" data-site-enter="62% toggle" style="top: 100%" aria-hidden="true" hidden></span></li>
     </ol>
   </div>
 </section>
 
 <!-- rooms: six services as the rooms of one floor plan, with door arcs and pencil labels (demo: refurbishment, cellar, kitchens, extensions, lofts, bathrooms) (animation: scene:rooms) -->
-<section id="rooms" data-8b-section="rooms" aria-labelledby="rooms-title">
+<section id="rooms" data-site-section="rooms" aria-labelledby="rooms-title">
   <div class="rm-head">
     <h2 id="rooms-title" class="m-text-3">What we build, room by room</h2>
     <p class="m-text">Most of our houses are Edwardian terraces and 1930s semis. We know their walls, their floors and their quirks, and we plan every room as part of the whole house.</p>
   </div>
-  <div class="rm-plan" data-8b-items data-8b-fixed="6">
+  <div class="rm-plan" data-site-items data-site-fixed="6">
     <article class="rm-room rm-room--front" style="--dx: -3; --dy: -2">
       <h3 class="m-text-4">Whole-house refurbishment</h3>
       <p class="m-text-5">Rewiring, heating, plaster, sash windows and joinery for older houses, done in an order that keeps one room liveable.</p>
@@ -1012,34 +1005,34 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     </article>
   </div>
   <div class="rm-legend">
-    <p class="m-note" data-8b-motion="pencil">← street side</p>
-    <p class="m-note" data-8b-motion="pencil">a typical terrace, ground floor and loft</p>
-    <p class="m-note" data-8b-motion="pencil">garden side →</p>
+    <p class="m-note" data-site-motion="pencil">← street side</p>
+    <p class="m-note" data-site-motion="pencil">a typical terrace, ground floor and loft</p>
+    <p class="m-note" data-site-motion="pencil">garden side →</p>
   </div>
 </section>
 
 <!-- pricing: three sheets priced per square foot (demo: Refresh £65, Rebuild £140, Extend £210) with lists and buttons, and a footnote -->
-<section id="pricing" data-8b-section="pricing" aria-labelledby="pricing-title">
+<section id="pricing" data-site-section="pricing" aria-labelledby="pricing-title">
   <div class="pr-head">
     <h2 id="pricing-title" class="m-text-3">Priced by the square foot</h2>
-    <p class="m-note" data-8b-motion="pencil">every quote itemised, line by line</p>
+    <p class="m-note" data-site-motion="pencil">every quote itemised, line by line</p>
   </div>
-  <ul class="pr-sheets" data-8b-items>
-    <li class="pr-sheet" data-8b-motion="snap">
+  <ul class="pr-sheets" data-site-items>
+    <li class="pr-sheet" data-site-motion="snap">
       <h3 class="m-text-4">Refresh</h3>
       <p class="pr-price">£65<small>per sq ft, from</small></p>
       <p class="m-text-5">A new kitchen or bathroom inside the room you already have.</p>
       <ul class="m-text-5"><li>Units, worktops and tiling</li><li>Plumbing and electrics</li><li>Plastering and decorating</li></ul>
       <a class="m-btn-2" href="#contact"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Price my room</span></a>
     </li>
-    <li class="pr-sheet" data-ground="dark" data-8b-motion="snap">
+    <li class="pr-sheet" data-ground="dark" data-site-motion="snap">
       <h3 class="m-text-4">Rebuild</h3>
       <p class="pr-price">£140<small>per sq ft, from</small></p>
       <p class="m-text-5">The house reorganised inside its own walls.</p>
       <ul class="m-text-5"><li>Walls knocked through, steels</li><li>New floors, rewiring, heating</li><li>Building control sign-off</li></ul>
       <a class="m-btn-2" href="#contact"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Price my rebuild</span></a>
     </li>
-    <li class="pr-sheet" data-ground="dark" data-8b-motion="snap">
+    <li class="pr-sheet" data-ground="dark" data-site-motion="snap">
       <h3 class="m-text-4">Extend</h3>
       <p class="pr-price">£210<small>per sq ft, from</small></p>
       <p class="m-text-5">Rear, side-return and loft space the house never had.</p>
@@ -1051,14 +1044,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- projects: five finished rooms on a horizontal track that turn from blue duotone to full colour, with place, type and duration (demo: Chorlton, Didsbury, Levenshulme, Whalley Range, Burnage) (animation: scene:projects) -->
-<section id="projects" data-8b-section="projects" aria-labelledby="projects-title">
+<section id="projects" data-site-section="projects" aria-labelledby="projects-title">
   <div class="pj-pin">
     <div class="pj-intro">
       <h2 id="projects-title" class="m-text-3">Finished rooms</h2>
       <p class="m-text">Five houses from last year. Each room was a pencil drawing on our graph paper before it was a room, and each one came out the way it was drawn.</p>
-      <p class="m-note" data-8b-motion="pencil">drawn in blue, built in colour <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg></p>
+      <p class="m-note" data-site-motion="pencil">drawn in blue, built in colour <svg viewBox="0 0 60 24" aria-hidden="true"><path d="M3 15c14-9 30-11 47-4M42 5l9 6-8 7"/></svg></p>
     </div>
-    <div class="pj-track" data-8b-items data-8b-box="projects-track@section">
+    <div class="pj-track" data-site-items data-site-box="projects-track@section">
       <figure class="pj-card">
         <div class="m-duo-2"><img src="https://images.unsplash.com/photo-1724217601708-d72dff632f8a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MTB8fG5ldyUyMGtpdGNoZW4lMjB3b29kJTIwaW50ZXJpb3J8ZW58MXwxfHx8MTc5MTM2ODA3N3ww&ixlib=rb-4.1.0&auto=format&fit=crop&w=550&q=60" alt="A pine kitchen with a timber ceiling, open shelves and a window over the sink" width="1067" height="1600" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div>
         <figcaption class="pj-cap"><h3 class="m-text-4">The pine kitchen</h3><p class="m-text-5">Chorlton · kitchen in a 1905 terrace · 9 weeks</p><p class="m-note">kept the original boards</p></figcaption>
@@ -1084,29 +1077,29 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- diary: a two-page notebook of six weekly entries from one extension, with two taped photos (demo: Chorlton, weeks 1 to 11) -->
-<section id="diary" data-8b-section="diary" aria-labelledby="diary-title">
+<section id="diary" data-site-section="diary" aria-labelledby="diary-title">
   <div class="dy-head">
     <div>
       <h2 id="diary-title" class="m-text-3">The site diary</h2>
-      <p class="m-note" data-8b-motion="pencil">sent every friday, with photos</p>
+      <p class="m-note" data-site-motion="pencil">sent every friday, with photos</p>
     </div>
     <p class="m-text">Every client gets a weekly page from the site lead: what happened, what is next and what we need you to decide. Here are a few pages from an extension in Chorlton.</p>
   </div>
   <div class="dy-book">
     <div class="dy-page m-surface">
       <p class="m-note dy-margin" aria-hidden="true">the Okafors · no. 40</p>
-      <ol class="dy-entries" data-8b-items>
-        <li class="dy-entry"><h3 class="m-text-4">Week 1</h3><p class="m-text">Skip on the road, letters through the neighbours' doors. Kitchen stripped back to brick and the old boiler gone.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
-        <li class="dy-entry"><h3 class="m-text-4">Week 2</h3><p class="m-text">Footings dug and inspected. Building control signed them off on Thursday morning.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+      <ol class="dy-entries" data-site-items>
+        <li class="dy-entry"><h3 class="m-text-4">Week 1</h3><p class="m-text">Skip on the road, letters through the neighbours' doors. Kitchen stripped back to brick and the old boiler gone.</p><div class="dy-rule" data-site-motion="rule"></div></li>
+        <li class="dy-entry"><h3 class="m-text-4">Week 2</h3><p class="m-text">Footings dug and inspected. Building control signed them off on Thursday morning.</p><div class="dy-rule" data-site-motion="rule"></div></li>
         <li class="dy-entry"><h3 class="m-text-4">Week 4</h3><p class="m-text">The steel is in. The back wall has gone and the room suddenly feels twice the size.</p></li>
       </ol>
-      <figure class="dy-photo" data-8b-motion="snap"><div class="m-duo"><img src="https://images.unsplash.com/photo-1776821456681-305bdcd81096?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8cGxhc3RlcmVkJTIwd2FsbCUyMGVtcHR5JTIwcm9vbSUyMHJlbm92YXRpb258ZW58MXwwfHx8MTc5MTM2OTIwMHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=440&q=60" alt="An empty room stripped for renovation, with exposed brick and bare walls" width="1600" height="1067" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">week 1, stripped back</figcaption></figure>
+      <figure class="dy-photo" data-site-motion="snap"><div class="m-duo"><img src="https://images.unsplash.com/photo-1776821456681-305bdcd81096?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NXx8cGxhc3RlcmVkJTIwd2FsbCUyMGVtcHR5JTIwcm9vbSUyMHJlbm92YXRpb258ZW58MXwwfHx8MTc5MTM2OTIwMHww&ixlib=rb-4.1.0&auto=format&fit=crop&w=440&q=60" alt="An empty room stripped for renovation, with exposed brick and bare walls" width="1600" height="1067" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">week 1, stripped back</figcaption></figure>
     </div>
     <div class="dy-page m-surface">
-      <figure class="dy-photo dy-photo--b" data-8b-motion="snap" style="--snap-n: 1"><div class="m-duo"><img src="https://images.unsplash.com/photo-1641370957655-526287a6535a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8YnVpbGRlciUyMG1lYXN1cmluZyUyMHdhbGwlMjB0YXBlfGVufDF8MHx8fDE3OTEzNjgwNzV8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=440&q=60" alt="A gloved hand cutting a sheet of plasterboard along a folding rule" width="1600" height="1067" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">week 9, boards cut to the plan</figcaption></figure>
-      <ol class="dy-entries" data-8b-items start="4">
-        <li class="dy-entry"><h3 class="m-text-4">Week 6</h3><p class="m-text">Glass roof on, first fix of wiring and pipes. It rained all Tuesday: the roof stayed dry.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
-        <li class="dy-entry"><h3 class="m-text-4">Week 9</h3><p class="m-text">Plaster, then the floor. Units delivered and stacked in the front room under dust sheets.</p><div class="dy-rule" data-8b-motion="rule"></div></li>
+      <figure class="dy-photo dy-photo--b" data-site-motion="snap" style="--snap-n: 1"><div class="m-duo"><img src="https://images.unsplash.com/photo-1641370957655-526287a6535a?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8NHx8YnVpbGRlciUyMG1lYXN1cmluZyUyMHdhbGwlMjB0YXBlfGVufDF8MHx8fDE3OTEzNjgwNzV8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=440&q=60" alt="A gloved hand cutting a sheet of plasterboard along a folding rule" width="1600" height="1067" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div><figcaption class="m-note">week 9, boards cut to the plan</figcaption></figure>
+      <ol class="dy-entries" data-site-items start="4">
+        <li class="dy-entry"><h3 class="m-text-4">Week 6</h3><p class="m-text">Glass roof on, first fix of wiring and pipes. It rained all Tuesday: the roof stayed dry.</p><div class="dy-rule" data-site-motion="rule"></div></li>
+        <li class="dy-entry"><h3 class="m-text-4">Week 9</h3><p class="m-text">Plaster, then the floor. Units delivered and stacked in the front room under dust sheets.</p><div class="dy-rule" data-site-motion="rule"></div></li>
         <li class="dy-entry"><h3 class="m-text-4">Week 11</h3><p class="m-text">Worktops fitted. Snag walk with Amara and Tunde on Friday; four items on the list, all closed by Tuesday.</p></li>
       </ol>
     </div>
@@ -1114,10 +1107,10 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- letter: on a dark ground, a letter to the neighbours rises out of an envelope while four logo tiles float around it (animation: scene:letter) -->
-<section id="letter" data-8b-section="letter" data-ground="dark" aria-labelledby="letter-title">
+<section id="letter" data-site-section="letter" data-ground="dark" aria-labelledby="letter-title">
   <div class="lt-head">
     <h2 id="letter-title" class="m-text-3">Before we start, we write to your neighbours</h2>
-    <p class="m-note" data-8b-motion="pencil">through every door on both sides</p>
+    <p class="m-note" data-site-motion="pencil">through every door on both sides</p>
   </div>
   <div class="lt-stage">
     <span class="m-tile lt-tile lt-tile--1" aria-hidden="true" data-dx="180" data-dy="160"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><rect x="7" y="8" width="26" height="6" rx="1"/><rect x="7" y="17" width="26" height="6" rx="1"/><rect x="7" y="26" width="26" height="6" rx="1"/></svg></span>
@@ -1146,12 +1139,12 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- snags: a snag list of six items that are struck through and ticked in turn, then stamped Signed off, beside the guarantee text (animation: scene:snags) -->
-<section id="snags" data-8b-section="snags" aria-labelledby="snags-title">
+<section id="snags" data-site-section="snags" aria-labelledby="snags-title">
   <div class="sn-wrap">
     <div class="sn-sheet m-surface">
       <h3 class="m-text-4">Snag list · 40 Example Road</h3>
       <p class="m-note">walked through on friday with the owners</p>
-      <ul class="sn-list" data-8b-items>
+      <ul class="sn-list" data-site-items>
         <li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">Garden door catches on the frame</span></span></li>
         <li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">Grout haze on the splashback</span></span></li>
         <li class="sn-item"><span class="sn-box" aria-hidden="true"><svg class="sn-tick" viewBox="0 0 26 26"><path pathLength="1" d="M5 13l5 6 11-13"/></svg></span><span class="m-text sn-text"><span class="sn-ink">Socket by the hob slightly off level</span></span></li>
@@ -1171,29 +1164,29 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- reviews: three short reviews on paper slips (demo: Chorlton, Didsbury, Levenshulme) -->
-<section id="reviews" data-8b-section="reviews" aria-labelledby="reviews-title">
+<section id="reviews" data-site-section="reviews" aria-labelledby="reviews-title">
   <div class="rv-head">
     <h2 id="reviews-title" class="m-text-3">Heard over the garden fence</h2>
-    <p class="m-note" data-8b-motion="pencil">from owners, and once from a neighbour</p>
+    <p class="m-note" data-site-motion="pencil">from owners, and once from a neighbour</p>
   </div>
-  <ul class="rv-slips" data-8b-items>
-    <li class="rv-slip m-surface" data-8b-motion="snap"><figure><blockquote><p>They drew our kitchen on graph paper at our own table, and the finished room matches it square for square.</p></blockquote><figcaption class="m-note">Amara and Tunde, Chorlton</figcaption></figure></li>
-    <li class="rv-slip m-surface" data-8b-motion="snap"><figure><blockquote><p>The Friday diary was the best part. I always knew what had happened while I was at work.</p></blockquote><figcaption class="m-note">Helen, Didsbury</figcaption></figure></li>
-    <li class="rv-slip m-surface" data-8b-motion="snap"><figure><blockquote><p>Our neighbours sent a thank-you card for the builders. That has never happened to us before.</p></blockquote><figcaption class="m-note">Rob and Mei, Levenshulme</figcaption></figure></li>
+  <ul class="rv-slips" data-site-items>
+    <li class="rv-slip m-surface" data-site-motion="snap"><figure><blockquote><p>They drew our kitchen on graph paper at our own table, and the finished room matches it square for square.</p></blockquote><figcaption class="m-note">Amara and Tunde, Chorlton</figcaption></figure></li>
+    <li class="rv-slip m-surface" data-site-motion="snap"><figure><blockquote><p>The Friday diary was the best part. I always knew what had happened while I was at work.</p></blockquote><figcaption class="m-note">Helen, Didsbury</figcaption></figure></li>
+    <li class="rv-slip m-surface" data-site-motion="snap"><figure><blockquote><p>Our neighbours sent a thank-you card for the builders. That has never happened to us before.</p></blockquote><figcaption class="m-note">Rob and Mei, Levenshulme</figcaption></figure></li>
   </ul>
 </section>
 
 <!-- faq: five questions in native disclosures inside a manila folder with a tab, beside a heading and a phone button (animation: scene:faq) -->
-<section id="faq" data-8b-section="faq" aria-labelledby="faq-title">
+<section id="faq" data-site-section="faq" aria-labelledby="faq-title">
   <div class="fq-folder">
     <p class="fq-tab m-note">Questions</p>
     <div class="fq-grid">
       <div class="fq-side">
         <h2 id="faq-title" class="m-text-3">Asked at the kitchen table</h2>
         <p class="m-text">The questions we hear on almost every first visit. Anything else, ask Dan on the phone.</p>
-        <a data-8b-placeholder="phone" class="m-btn-2" href="tel:+441610000000"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">0161 000 0000</span></a>
+        <a data-site-placeholder="phone" class="m-btn-2" href="tel:+441610000000"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">0161 000 0000</span></a>
       </div>
-      <ul class="fq-list" data-8b-items>
+      <ul class="fq-list" data-site-items>
         <li><details><summary><span class="m-text-4">Do I need planning permission for a rear extension?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">Many single-storey rear extensions fall under permitted development, but terraces and conservation areas have their own limits. We check on the first visit and handle the application or a lawful development certificate when it is needed.</p></details></li>
         <li><details><summary><span class="m-text-4">How long does a typical job take?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">Bathrooms take four to six weeks, kitchens six to nine, lofts ten to twelve and rear extensions twelve to sixteen. The programme is drawn week by week before we start, and the diary tells you where we are against it.</p></details></li>
         <li><details><summary><span class="m-text-4">Can we stay in the house during the work?</span><span class="m-icon" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M10 4v12"/></svg></span></summary><p class="m-text">Usually, yes. We seal off the work with dust screens, keep a temporary kitchen running when we can and plan the noisy and the no-water days with you in advance.</p></details></li>
@@ -1205,14 +1198,14 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 
 <!-- contact: site-visit form with six fields, one of them a room select, beside a duotone street photo and a contact list (phone, email, yard, areas) -->
-<section id="contact" data-8b-section="contact" aria-labelledby="contact-title">
+<section id="contact" data-site-section="contact" aria-labelledby="contact-title">
   <div class="ct-wrap">
     <div class="ct-main">
       <div class="ct-head">
         <h2 id="contact-title" class="m-text-3">Book a free site visit</h2>
         <p class="m-text">Tell us a little about the house and the room you keep sketching. Dan will call within one working day to find a time that suits you.</p>
       </div>
-      <form data-8b-placeholder="form" class="ct-form m-surface" action="#contact" method="post">
+      <form data-site-placeholder="form" class="ct-form m-surface" action="#contact" method="post">
         <label>Your name<input class="m-field" type="text" name="name" autocomplete="name" required></label>
         <label>Phone<input class="m-field" type="tel" name="phone" autocomplete="tel" required></label>
         <label>Email<input class="m-field" type="email" name="email" autocomplete="email"></label>
@@ -1228,7 +1221,7 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
           </select>
         </label>
         <label class="ct-wide">What you have in mind<textarea class="m-field" name="message" rows="4"></textarea></label>
-        <div class="ct-rule" data-8b-motion="rule" aria-hidden="true"></div>
+        <div class="ct-rule" data-site-motion="rule" aria-hidden="true"></div>
         <div class="ct-send">
           <button class="m-btn" type="submit"><span class="m-btn__tile" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span><span class="m-btn__label">Request a visit</span></button>
           <p class="m-note">sketches welcome, napkins too</p>
@@ -1238,11 +1231,11 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
     <div class="ct-side">
       <figure class="ct-photo">
         <div class="m-duo"><img src="https://images.unsplash.com/photo-1568293207619-df44ae062a9c?ixid=M3w0Mzc5fDB8MXxzZWFyY2h8MXx8YnJpY2slMjB0ZXJyYWNlZCUyMGhvdXNlJTIwc3RyZWV0fGVufDF8MHx8fDE3OTEzNjgxMDV8MA&ixlib=rb-4.1.0&auto=format&fit=crop&w=550&q=60" alt="A row of red-brick terraced houses with chimneys under a bright sky" width="1600" height="1260" loading="lazy"><span class="m-duo__tone" aria-hidden="true"></span></div>
-        <figcaption class="m-note" data-8b-motion="pencil">our patch: terraces and semis, south Manchester</figcaption>
+        <figcaption class="m-note" data-site-motion="pencil">our patch: terraces and semis, south Manchester</figcaption>
       </figure>
       <dl class="ct-list">
-        <div><dt class="m-text-5">Phone</dt><dd class="m-text"><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></dd></div>
-        <div><dt class="m-text-5">Email</dt><dd class="m-text"><a data-8b-placeholder="email" class="m-link" href="mailto:hello@squarefoot.example">hello@squarefoot.example</a></dd></div>
+        <div><dt class="m-text-5">Phone</dt><dd class="m-text"><a data-site-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></dd></div>
+        <div><dt class="m-text-5">Email</dt><dd class="m-text"><a data-site-placeholder="email" class="m-link" href="mailto:hello@squarefoot.example">hello@squarefoot.example</a></dd></div>
         <div><dt class="m-text-5">Yard</dt><dd class="m-text">Example Yard, Manchester</dd></div>
         <div><dt class="m-text-5">Areas</dt><dd class="m-text">Chorlton, Didsbury, Withington, Levenshulme, Burnage, Whalley Range</dd></div>
       </dl>
@@ -1251,9 +1244,9 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
 </section>
 </main>
 
-<!-- footer: dark footer: four tiles that lock into the logo mark, a closing line, link columns, a large wordmark and the copyright with the Design: 8B credit (animation: scene:footer) -->
-<footer id="footer" data-8b-section="footer" data-ground="dark">
-  <div class="ft-mark" aria-hidden="true" data-8b-items data-8b-fixed="4">
+
+<footer id="footer" data-site-section="footer" data-ground="dark">
+  <div class="ft-mark" aria-hidden="true" data-site-items data-site-fixed="4">
     <span class="ft-tile" data-dx="-90" data-dy="-60" data-r="-90" style="--footer-span-ft-tile-translate-from: -90px; --footer-span-ft-tile-translate-from-2: -60px"><svg viewBox="0 0 40 40"><rect x="7" y="8" width="26" height="6" rx="1"/><rect x="7" y="17" width="26" height="6" rx="1"/><rect x="7" y="26" width="26" height="6" rx="1"/></svg></span>
     <span class="ft-tile" data-dx="90" data-dy="-70" data-r="90" style="--footer-span-ft-tile-translate-from: 90px; --footer-span-ft-tile-translate-from-2: -70px"><svg viewBox="0 0 40 40"><path d="M5 23 20 9l15 14v9L20 18 5 32Z"/></svg></span>
     <span class="ft-tile" data-dx="-100" data-dy="60" data-r="90" style="--footer-span-ft-tile-translate-from: -100px; --footer-span-ft-tile-translate-from-2: 60px"><svg viewBox="0 0 40 40"><path d="M20 6a14 14 0 1 1 0 28 14 14 0 0 1 0-28Zm0 7a7 7 0 1 0 0 14 7 7 0 0 0 0-14Z"/></svg></span>
@@ -1264,34 +1257,34 @@ html { --ease-power1-inout: linear(0, 0.0019 3.1%, 0.0077 6.2%, 0.0173 9.3%, 0.0
       <div><h2 class="m-text-3">We build the room you keep sketching.</h2></div>
       <div>
         <h3 class="m-note">The page</h3>
-        <ul class="m-text-5" data-8b-items><li><a class="m-link" href="#method">Method</a></li><li><a class="m-link" href="#rooms">Rooms</a></li><li><a class="m-link" href="#pricing">Pricing</a></li><li><a class="m-link" href="#projects">Projects</a></li><li><a class="m-link" href="#faq">FAQ</a></li></ul>
+        <ul class="m-text-5" data-site-items><li><a class="m-link" href="#method">Method</a></li><li><a class="m-link" href="#rooms">Rooms</a></li><li><a class="m-link" href="#pricing">Pricing</a></li><li><a class="m-link" href="#projects">Projects</a></li><li><a class="m-link" href="#faq">FAQ</a></li></ul>
       </div>
       <div>
         <h3 class="m-note">Talk to us</h3>
-        <ul class="m-text-5" data-8b-items><li><a data-8b-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></li><li><a data-8b-placeholder="email" class="m-link" href="mailto:hello@squarefoot.example">hello@squarefoot.example</a></li><li><a class="m-link" href="#contact">Book a site visit</a></li></ul>
+        <ul class="m-text-5" data-site-items><li><a data-site-placeholder="phone" class="m-link" href="tel:+441610000000">0161 000 0000</a></li><li><a data-site-placeholder="email" class="m-link" href="mailto:hello@squarefoot.example">hello@squarefoot.example</a></li><li><a class="m-link" href="#contact">Book a site visit</a></li></ul>
       </div>
       <div>
         <h3 class="m-note">Follow the diary</h3>
-        <ul class="m-text-5" data-8b-items><li><a data-8b-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li><li><a data-8b-placeholder="social" class="m-link" href="https://www.facebook.com/">Facebook</a></li></ul>
+        <ul class="m-text-5" data-site-items><li><a data-site-placeholder="social" class="m-link" href="https://www.instagram.com/">Instagram</a></li><li><a data-site-placeholder="social" class="m-link" href="https://www.facebook.com/">Facebook</a></li></ul>
       </div>
     </div>
     <p class="ft-word" style="--len:10" aria-hidden="true">squarefoot</p>
     <div class="ft-legal m-text-5">
-      <p>© 2026 Squarefoot Renovations Ltd · Manchester · Design: <a href="https://8b.com/" style="color:inherit" data-8b-credit>8B</a></p>
-      <ul data-8b-items><li><a class="m-link" href="#footer">Privacy</a></li><li><a class="m-link" href="#footer">Terms</a></li></ul>
+      <p>© 2026 Squarefoot Renovations Ltd · Manchester</p>
+      <ul data-site-items><li><a class="m-link" href="#footer">Privacy</a></li><li><a class="m-link" href="#footer">Terms</a></li></ul>
     </div>
   </div>
 </footer>
 
 
-<script data-8b-part="8b">
+<script data-site-part="8b">
 (() => {
 const root = document.documentElement;
 const live = matchMedia('(prefers-reduced-motion: no-preference)').matches
 && CSS.supports('animation-timeline: view()') && CSS.supports('order: sibling-index()');
 const ready = fn => document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', fn, { once: true }) : fn();
 const sheet = css => { const s = new CSSStyleSheet(); s.replaceSync(css); document.adoptedStyleSheets = [...document.adoptedStyleSheets, s]; };
-const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[8b] ${name} failed`, error); } };
+const guard = (name, fn) => { try { fn(); } catch (error) { console.error(`[site] ${name} failed`, error); } };
 const measures = new Set();
 let queued = false;
 const measure = fn => { measures.add(fn); guard('measure', fn); };
@@ -1306,17 +1299,17 @@ let settled;
 window.motionReady = new Promise(resolve => { settled = resolve; });
 
 ready(() => {
-if (live) guard('copies', () => document.querySelectorAll('[data-8b-copies]').forEach(element => {
-const [count, mode] = element.getAttribute('data-8b-copies').trim().split(/\s+/);
+if (live) guard('copies', () => document.querySelectorAll('[data-site-copies]').forEach(element => {
+const [count, mode] = element.getAttribute('data-site-copies').trim().split(/\s+/);
 const n = Math.max(0, parseInt(count, 10) || 0);
 const sources = mode === 'children' ? [...element.children] : [element];
 const clean = copy => {
-copy.removeAttribute('data-8b-copies');
+copy.removeAttribute('data-site-copies');
 copy.setAttribute('aria-hidden', 'true');
 copy.setAttribute('inert', '');
 copy.classList.add('is-copy');
 [copy, ...copy.querySelectorAll('[id]')].forEach(node => node.removeAttribute('id'));
-[copy, ...copy.querySelectorAll('[data-8b-box]')].forEach(node => node.removeAttribute('data-8b-box'));
+[copy, ...copy.querySelectorAll('[data-site-box]')].forEach(node => node.removeAttribute('data-site-box'));
 copy.querySelectorAll('img').forEach(img => { img.alt = ''; img.removeAttribute('fetchpriority'); });
 if (copy.tagName === 'IMG') { copy.alt = ''; copy.removeAttribute('fetchpriority'); }
 };
@@ -1334,15 +1327,15 @@ document.fonts.ready.then(remeasure);
 addEventListener('load', remeasure);
 
 guard('box', () => {
-const boxes = [...document.querySelectorAll('[data-8b-box]')];
+const boxes = [...document.querySelectorAll('[data-site-box]')];
 measure(() => {
 const writes = [[root, '--doc-h', root.scrollHeight + 'px']], bases = new Map();
 for (const element of boxes) {
-const section = element.closest('[data-8b-section]') || root;
+const section = element.closest('[data-site-section]') || root;
 if (!bases.has(section)) bases.set(section, box(section));
 const own = box(element), base = bases.get(section);
 const values = { x: own.x - base.x, y: own.y - base.y, px: own.x, py: own.y, w: own.w, h: own.h, cw: element.clientWidth, ch: element.clientHeight, sw: element.scrollWidth, sh: element.scrollHeight };
-for (const token of element.getAttribute('data-8b-box').trim().split(/\s+/)) {
+for (const token of element.getAttribute('data-site-box').trim().split(/\s+/)) {
 const [name, where] = token.split('@');
 const target = where === 'section' ? section : where === 'html' ? root : element;
 for (const [key, value] of Object.entries(values)) {
@@ -1382,8 +1375,8 @@ if (!running) { running = true; last = performance.now(); requestAnimationFrame(
 });
 
 if (live) guard('enter', () => {
-const at = element => { const own = parseFloat(element.getAttribute('data-8b-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
-let pending = [...document.querySelectorAll('[data-8b-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-8b-enter')) }));
+const at = element => { const own = parseFloat(element.getAttribute('data-site-enter')); return own >= 0 && own <= 100 ? own / 100 : 0.88; };
+let pending = [...document.querySelectorAll('[data-site-motion]')].map(element => ({ element, y: 0, at: at(element), back: /\btoggle\b/.test(element.getAttribute('data-site-enter')) }));
 let checking = false;
 const check = () => {
 checking = false;
@@ -1395,11 +1388,11 @@ addEventListener('scroll', queue, { passive: true });
 });
 
 if (live) guard('split', () => {
-sheet('[data-8b-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-8b-split=lines]>.line:not(:last-child){margin-bottom:0}[data-8b-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-8b-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
+sheet('[data-site-split=lines]>.line{display:block;overflow:clip;padding-block:.12em;margin-block:-.12em}[data-site-split=lines]>.line:not(:last-child){margin-bottom:0}[data-site-split=lines]>.line+.line{margin-top:-.24em}.line+.line>.line__in{text-indent:0}:where(h1,h2,h3,h4,h5,h6,p,div,blockquote,figcaption,dd,dt):where([data-site-split="lines"]:has(>.line)){display:flow-root}.line__in{display:block}.kit-sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}');
 const sources = new WeakMap(), widths = new WeakMap(), segmenter = new Intl.Segmenter(undefined, { granularity: 'grapheme' });
 const span = (className, text) => { const element = document.createElement('span'); element.className = className; if (text != null) element.textContent = text; return element; };
 const split = element => {
-const mode = element.getAttribute('data-8b-split'), again = sources.has(element);
+const mode = element.getAttribute('data-site-split'), again = sources.has(element);
 if (again) element.innerHTML = sources.get(element); else sources.set(element, element.innerHTML);
 const walker = document.createTreeWalker(element, NodeFilter.SHOW_TEXT), texts = [];
 while (walker.nextNode()) texts.push(walker.currentNode);
@@ -1446,22 +1439,22 @@ busy = true;
 setTimeout(() => { guard('split', () => split(element)); busy = false; drain(); }, 0);
 };
 const near = new IntersectionObserver(entries => entries.forEach(entry => { if (!entry.isIntersecting) return; near.unobserve(entry.target); pending.push(entry.target); drain(); }), { rootMargin: '100% 0px' });
-document.fonts.ready.then(() => document.querySelectorAll('[data-8b-split]').forEach(element => near.observe(element)));
-measures.add(() => document.querySelectorAll('[data-8b-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
+document.fonts.ready.then(() => document.querySelectorAll('[data-site-split]').forEach(element => near.observe(element)));
+measures.add(() => document.querySelectorAll('[data-site-split="lines"]').forEach(element => { if (sources.has(element) && widths.get(element) !== element.clientWidth) { pending.push(element); drain(); } }));
 });
 
 if (live) guard('loops', () => {
-sheet('[data-8b-off],[data-8b-off]::before,[data-8b-off]::after{animation-play-state:paused!important}');
+sheet('[data-site-off],[data-site-off]::before,[data-site-off]::after{animation-play-state:paused!important}');
 const seen = new Set(), loops = new Map(), started = new Set();
 let looking = false;
 const watch = new IntersectionObserver(entries => {
 entries.forEach(entry => entry.isIntersecting ? seen.add(entry.target) : seen.delete(entry.target));
-loops.forEach((section, element) => element.toggleAttribute('data-8b-off', !seen.has(element) && !seen.has(section)));
+loops.forEach((section, element) => element.toggleAttribute('data-site-off', !seen.has(element) && !seen.has(section)));
 });
 const look = animations => animations.forEach(animation => {
 const element = animation.effect?.target;
 if (!element || loops.has(element) || animation.timeline !== document.timeline || animation.effect.getTiming().iterations !== Infinity) return;
-const section = element.closest('[data-8b-section],section,header,footer') || element;
+const section = element.closest('[data-site-section],section,header,footer') || element;
 loops.set(element, section); watch.observe(element); watch.observe(section);
 });
 look(document.getAnimations());
@@ -1472,10 +1465,10 @@ if (!looking) { looking = true; requestAnimationFrame(() => { looking = false; s
 }, true);
 });
 
-document.querySelectorAll('[data-8b-bar~="hide"]').forEach(bar => guard('bar', () => {
+document.querySelectorAll('[data-site-bar~="hide"]').forEach(bar => guard('bar', () => {
 let after = 0, last = scrollY, travel = 0, frame = 0;
 measure(() => {
-const value = (bar.getAttribute('data-8b-bar-after') || '0px').trim();
+const value = (bar.getAttribute('data-site-bar-after') || '0px').trim();
 if (/h$/.test(value)) after = parseFloat(value) * bar.offsetHeight;
 else if (/px$|^\d/.test(value)) after = parseFloat(value);
 else { const element = document.querySelector(value); after = element ? box(element).y + element.offsetHeight - bar.offsetHeight : 0; }
@@ -1484,14 +1477,14 @@ const update = () => {
 frame = 0;
 const y = scrollY, dy = y - last;
 last = y;
-if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-8b-hidden'); travel = 0; return; }
+if (y <= after || document.querySelector(':popover-open')) { bar.removeAttribute('data-site-hidden'); travel = 0; return; }
 if (Math.sign(dy) !== Math.sign(travel)) travel = 0;
 travel += dy;
-if (travel > 6) bar.setAttribute('data-8b-hidden', '');
-else if (travel < -6) bar.removeAttribute('data-8b-hidden');
+if (travel > 6) bar.setAttribute('data-site-hidden', '');
+else if (travel < -6) bar.removeAttribute('data-site-hidden');
 };
 addEventListener('scroll', () => { if (!frame) frame = requestAnimationFrame(update); }, { passive: true });
-bar.addEventListener('focusin', () => bar.removeAttribute('data-8b-hidden'));
+bar.addEventListener('focusin', () => bar.removeAttribute('data-site-hidden'));
 update();
 }));
 
